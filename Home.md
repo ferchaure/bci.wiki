@@ -1,10 +1,12 @@
 ### Planned Development
 
-* Spike Sorting
+* Spike Sorting.
 
-* Standard formats support
+* Standard formats support.
 
-* More hardware support
+* Documentation for add new formats.
 
-* Add Cython code
+* More hardware support.
+
+* Add Cython code.
 
