@@ -1,3 +1,10 @@
+### Quick Installation
+
+* Download and install the [anaconda](http://continuum.io/downloads) python distribution. Anaconda is a batteries-included Python 2.7 distribution. We will use the Anaconda-included numpy, PyQt and SciPy, and probably other packages in the future.
+
+* Install PyQTGraph by running "pip install pyqtgraph" in your terminal.
+
+
 ### Planned Development
 
 * Spike Sorting.
