@@ -4,6 +4,9 @@
 
 * Install PyQTGraph by running "pip install pyqtgraph" in your terminal.
 
+* Install the Beep package. In some distributions(like Ubuntu) the pcspkr module is in blacklist.conf. In these cases run:  _sudo modprobe pcspkr_
+
+
 
 ### Planned Development
 
