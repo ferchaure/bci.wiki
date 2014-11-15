@@ -8,15 +8,31 @@
 
 
 
-### Planned Development
+### Long-term goals
 
 * Spike Sorting.
 
-* Standard formats support.
+* Standard file formats support.
 
 * Documentation for add new formats.
 
 * More hardware support.
 
-* Add Cython code.
+* Cython code.
+
+* Better beep system.
+
+
+### Planned Development
+
+* Online median estimation.
+
+* Add power graphics of brain waves. 
+
+* Support for hardware spike detection.
+
+* Better repository structure.
+
+
+
 
