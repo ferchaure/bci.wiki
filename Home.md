@@ -23,6 +23,7 @@ with the following content
     SUBSYSTEM=="usb", ATTRS{idVendor}=="151f", MODE="0666"
 
 restart service udev (as root user)
+
     service udev restart
 
 ### Long-term goals
