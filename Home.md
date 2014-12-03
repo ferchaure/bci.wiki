@@ -43,8 +43,6 @@ restart service udev (as root user)
 
 ### Planned Development
 
-* Online median estimation.
-
 * Add power graphics of brain waves. 
 
 * Support for hardware spike detection.
