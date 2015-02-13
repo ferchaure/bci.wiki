@@ -43,11 +43,11 @@ restart service udev (as root user)
 
 ### Planned Development
 
-* Add power graphics of brain waves. 
-
 * Support for hardware spike detection.
 
 * Better repository structure.
+
+* A fast and automatic clustering algorithm for spike's templates
 
 
 
